@@ -6,6 +6,33 @@
     <description>FramePair official update channel</description>
     <language>en</language>
     <item>
+      <title>FramePair 0.3.6.2</title>
+      <link>https://github.com/CedricChanning/FramePair/releases/tag/v0.3.6.2</link>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.3.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+# FramePair 0.3.6.2
+
+- Merge photos with different RGB color profiles, such as sRGB and Display P3. Turn on Allow Different Color Profiles in Merge in General Settings.
+- Choose Display P3 (default) or sRGB. Only groups with different profiles are converted.
+- In Output Preview, click a conversion badge to see each photo’s original profile.
+      ]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+# FramePair 0.3.6.2
+
+- 现在可以拼合使用不同 RGB 色彩描述文件的照片，例如 sRGB 和 Display P3。在通用设置中开启「允许 Merge 使用不同色彩描述文件」即可
+- 目标色彩空间可选 Display P3（默认）或 sRGB。只有组内色彩描述文件不同的拼图会进行转换
+- 在输出预览中点击转换徽章，可查看每张照片原有的色彩描述文件
+      ]]></description>
+      <enclosure
+        url="https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.2/FramePair-0.3.6.2-macOS-arm64.zip"
+        sparkle:edSignature="+ddbmwPwuxxMBd8vfvfDAmv6o6KZXuopk39D5Jii7DfPrZlOMLboFiuVo4TUq2VXFs7/R61LYxEwAjpuZoHPAg=="
+        length="3837889"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>FramePair 0.3.6.1</title>
       <link>https://github.com/CedricChanning/FramePair/releases/tag/v0.3.6.1</link>
       <sparkle:version>18</sparkle:version>

@@ -16,7 +16,7 @@ FramePair is a native photo-arrangement app for Apple Silicon Macs. It turns loc
 
 All processing stays on the Mac. Original photos remain unchanged, and existing files are never silently overwritten. Before export, the final order, filenames, output format, and destination can be reviewed together.
 
-[Download FramePair 0.3.6.1 DMG](https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.1/FramePair-0.3.6.1-macOS-arm64.dmg) · [All releases](https://github.com/CedricChanning/FramePair/releases) · [Report an issue](https://github.com/CedricChanning/FramePair/issues)
+[Download FramePair 0.3.6.2 DMG](https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.2/FramePair-0.3.6.2-macOS-arm64.dmg) · [All releases](https://github.com/CedricChanning/FramePair/releases) · [Report an issue](https://github.com/CedricChanning/FramePair/issues)
 
 ## Core capabilities
 
@@ -35,6 +35,7 @@ All processing stays on the Mac. Original photos remain unchanged, and existing 
   - An individual photo can be released and replaced, an empty position can be filled, and the top and bottom photos can exchange positions
   - Enable Allow Different Sizes in Merge in General Settings to combine photos with the same exact aspect ratio at different pixel sizes; larger photos are reduced to the smallest size in the group while preserving the full frame
   - The setting is off by default and applies to the current batch immediately. Downscaled badges show affected photos and their dimensions before and after resizing
+  - To merge photos with different RGB profiles, turn on Allow Different Color Profiles in Merge in General Settings and choose Display P3 (default) or sRGB. Click a conversion badge in Output Preview to see the original profiles
 - **Track pixel dimensions and aspect ratios throughout the workflow**
   - Source photos, arrangements, and Output Preview continue to show pixel dimensions and reduced aspect ratios for checking the final specification before export
   - Optional Auto Ratio Correction adjusts each dimension by up to 1% to match a built-in or custom ratio. It prefers cropping and repeats edge pixels only if no crop fits within the limit. Your source files stay unchanged
@@ -61,7 +62,7 @@ Source photos are always read-only. FramePair does not modify, move, rename, or 
 
 Every output is generated and checked before being written to its final destination. Existing destination files are not overwritten. Cancellation or any export failure stops the remaining work and rolls back outputs still owned by that run.
 
-Valid RGB ICC information required to interpret photo pixels is retained without color-space conversion. EXIF, GPS, IPTC, XMP, and other camera privacy metadata are not copied to exported files.
+By default, photos in a merge must have identical embedded RGB profiles. With Allow Different Color Profiles in Merge enabled, FramePair converts only mixed-profile groups and embeds the selected target profile. EXIF, GPS, IPTC, XMP, and other camera privacy metadata are not copied to exported files.
 
 ## Requirements and formats
 
@@ -74,13 +75,13 @@ Valid RGB ICC information required to interpret photo pixels is retained without
 | Interface | English, Simplified Chinese |
 | Processing | Local only |
 
-TIFF is an input format only. HDR, Animated PNG, multi-page TIFF, transparent images, color-space conversion, cloud sync, and direct publishing to social platforms are outside the current scope.
+TIFF is an input format only. HDR, Animated PNG, multi-page TIFF, transparent images, cloud sync, and direct publishing to social platforms are outside the current scope.
 
 ## Installation
 
 ### DMG
 
-1. Download `FramePair-0.3.6.1-macOS-arm64.dmg`
+1. Download `FramePair-0.3.6.2-macOS-arm64.dmg`
 2. Open the disk image
 3. Drag `FramePair.app` onto the Applications shortcut
 4. Eject the disk image
@@ -88,7 +89,7 @@ TIFF is an input format only. HDR, Animated PNG, multi-page TIFF, transparent im
 
 ### ZIP
 
-Download and extract `FramePair-0.3.6.1-macOS-arm64.zip`, then move `FramePair.app` into Applications.
+Download and extract `FramePair-0.3.6.2-macOS-arm64.zip`, then move `FramePair.app` into Applications.
 
 GitHub also provides automatically generated Source code archives. These contain repository files, not a runnable FramePair application.
 
@@ -110,7 +111,7 @@ FramePair 是面向 Apple Silicon Mac 的原生照片编排工具，用于将已
 
 全部处理均在 Mac 本地完成。原照片保持不变，已有文件不会被静默覆盖；导出前可以统一确认结果顺序、文件名、输出格式和目标位置。
 
-[下载 FramePair 0.3.6.1 DMG](https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.1/FramePair-0.3.6.1-macOS-arm64.dmg) · [全部版本](https://github.com/CedricChanning/FramePair/releases) · [反馈问题](https://github.com/CedricChanning/FramePair/issues)
+[下载 FramePair 0.3.6.2 DMG](https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.2/FramePair-0.3.6.2-macOS-arm64.dmg) · [全部版本](https://github.com/CedricChanning/FramePair/releases) · [反馈问题](https://github.com/CedricChanning/FramePair/issues)
 
 ## 核心功能
 
@@ -129,6 +130,7 @@ FramePair 是面向 Apple Silicon Mac 的原生照片编排工具，用于将已
   - 结果中的单张照片可以释放并重新补入，空缺可以回填，顶部和底部照片也可以交换位置
   - 在 General Settings 开启「允许 Merge 使用不同尺寸」后，可拼合精确同比例、不同像素尺寸的照片；较大照片按组内最小尺寸缩小，保留完整画面
   - 设置默认关闭，修改立即作用于当前批次。「已缩小」徽章显示受影响照片及其缩小前后的尺寸
+  - 在通用设置中开启「允许 Merge 使用不同色彩描述文件」，即可将不同 RGB 描述文件的照片统一转换为 Display P3（默认）或 sRGB。在输出预览中点击转换徽章可查看原始描述文件
 - **全程掌握像素尺寸与画面比例**
   - 来源照片、编排过程和 Output Preview 持续显示像素尺寸与约分比例，便于在导出前核对成片规格
   - 可选的自动比例校正允许宽高各调整最多 1%，以精确匹配内置或自定义比例。优先裁切，仅在允许范围内无法裁切到目标比例时复制边缘像素补齐，原文件保持不变
@@ -155,7 +157,7 @@ FramePair 是面向 Apple Silicon Mac 的原生照片编排工具，用于将已
 
 每个输出在正式写入前都会完成生成和复查。已有目标文件不会被覆盖。取消或任一导出失败会停止后续处理，并回滚仍属于本次执行的输出。
 
-解释照片像素所需的有效 RGB ICC 色彩信息会被保留，FramePair 不进行色彩空间转换。EXIF、GPS、IPTC、XMP 及其他相机隐私元数据不会复制到导出文件。
+默认情况下，同组照片的内嵌 RGB 色彩描述文件必须完全一致。开启「允许 Merge 使用不同色彩描述文件」后，FramePair 仅转换组内描述文件不同的拼图，并嵌入所选目标的色彩描述文件。EXIF、GPS、IPTC、XMP 及其他相机隐私元数据不会复制到导出文件。
 
 ## 支持环境与格式
 
@@ -168,13 +170,13 @@ FramePair 是面向 Apple Silicon Mac 的原生照片编排工具，用于将已
 | 界面 | 英文、简体中文 |
 | 处理位置 | 仅在本地完成 |
 
-TIFF 仅作为输入格式，不作为输出格式。HDR、Animated PNG、多页 TIFF、透明图片、色彩空间转换、云同步和直接发布到社交平台不在当前范围内。
+TIFF 仅作为输入格式，不作为输出格式。HDR、Animated PNG、多页 TIFF、透明图片、云同步和直接发布到社交平台不在当前范围内。
 
 ## 安装
 
 ### DMG
 
-1. 下载 `FramePair-0.3.6.1-macOS-arm64.dmg`
+1. 下载 `FramePair-0.3.6.2-macOS-arm64.dmg`
 2. 打开磁盘映像
 3. 将 `FramePair.app` 拖到「应用程序」快捷方式
 4. 推出磁盘映像
@@ -182,7 +184,7 @@ TIFF 仅作为输入格式，不作为输出格式。HDR、Animated PNG、多页
 
 ### ZIP
 
-下载并解压 `FramePair-0.3.6.1-macOS-arm64.zip`，再将 `FramePair.app` 移入「应用程序」。
+下载并解压 `FramePair-0.3.6.2-macOS-arm64.zip`，再将 `FramePair.app` 移入「应用程序」。
 
 GitHub 还会自动提供 Source code 压缩包。这些压缩包只包含仓库文件，不是可运行的 FramePair 应用。
 
