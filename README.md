@@ -16,7 +16,7 @@ FramePair is a native photo-arrangement app for Apple Silicon Macs. It turns loc
 
 All processing stays on the Mac. Original photos remain unchanged, and existing files are never silently overwritten. Before export, the final order, filenames, output format, and destination can be reviewed together.
 
-[Download FramePair 0.3.6.2 DMG](https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.2/FramePair-0.3.6.2-macOS-arm64.dmg) · [All releases](https://github.com/CedricChanning/FramePair/releases) · [Report an issue](https://github.com/CedricChanning/FramePair/issues)
+[Download FramePair 0.3.6.3 DMG](https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.3/FramePair-0.3.6.3-macOS-arm64.dmg) · [All releases](https://github.com/CedricChanning/FramePair/releases) · [Report an issue](https://github.com/CedricChanning/FramePair/issues)
 
 ## Core capabilities
 
@@ -81,7 +81,7 @@ TIFF is an input format only. HDR, Animated PNG, multi-page TIFF, transparent im
 
 ### DMG
 
-1. Download `FramePair-0.3.6.2-macOS-arm64.dmg`
+1. Download `FramePair-0.3.6.3-macOS-arm64.dmg`
 2. Open the disk image
 3. Drag `FramePair.app` onto the Applications shortcut
 4. Eject the disk image
@@ -89,7 +89,7 @@ TIFF is an input format only. HDR, Animated PNG, multi-page TIFF, transparent im
 
 ### ZIP
 
-Download and extract `FramePair-0.3.6.2-macOS-arm64.zip`, then move `FramePair.app` into Applications.
+Download and extract `FramePair-0.3.6.3-macOS-arm64.zip`, then move `FramePair.app` into Applications.
 
 GitHub also provides automatically generated Source code archives. These contain repository files, not a runnable FramePair application.
 
@@ -111,7 +111,7 @@ FramePair 是面向 Apple Silicon Mac 的原生照片编排工具，用于将已
 
 全部处理均在 Mac 本地完成。原照片保持不变，已有文件不会被静默覆盖；导出前可以统一确认结果顺序、文件名、输出格式和目标位置。
 
-[下载 FramePair 0.3.6.2 DMG](https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.2/FramePair-0.3.6.2-macOS-arm64.dmg) · [全部版本](https://github.com/CedricChanning/FramePair/releases) · [反馈问题](https://github.com/CedricChanning/FramePair/issues)
+[下载 FramePair 0.3.6.3 DMG](https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.3/FramePair-0.3.6.3-macOS-arm64.dmg) · [全部版本](https://github.com/CedricChanning/FramePair/releases) · [反馈问题](https://github.com/CedricChanning/FramePair/issues)
 
 ## 核心功能
 
@@ -176,7 +176,7 @@ TIFF 仅作为输入格式，不作为输出格式。HDR、Animated PNG、多页
 
 ### DMG
 
-1. 下载 `FramePair-0.3.6.2-macOS-arm64.dmg`
+1. 下载 `FramePair-0.3.6.3-macOS-arm64.dmg`
 2. 打开磁盘映像
 3. 将 `FramePair.app` 拖到「应用程序」快捷方式
 4. 推出磁盘映像
@@ -184,7 +184,7 @@ TIFF 仅作为输入格式，不作为输出格式。HDR、Animated PNG、多页
 
 ### ZIP
 
-下载并解压 `FramePair-0.3.6.2-macOS-arm64.zip`，再将 `FramePair.app` 移入「应用程序」。
+下载并解压 `FramePair-0.3.6.3-macOS-arm64.zip`，再将 `FramePair.app` 移入「应用程序」。
 
 GitHub 还会自动提供 Source code 压缩包。这些压缩包只包含仓库文件，不是可运行的 FramePair 应用。
 

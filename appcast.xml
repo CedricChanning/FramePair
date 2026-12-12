@@ -6,6 +6,29 @@
     <description>FramePair official update channel</description>
     <language>en</language>
     <item>
+      <title>FramePair 0.3.6.3</title>
+      <link>https://github.com/CedricChanning/FramePair/releases/tag/v0.3.6.3</link>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.3.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="en" sparkle:format="markdown"><![CDATA[
+# FramePair 0.3.6.3
+
+- Fixed an issue that caused some sRGB photos to fail verification when exported as JPEG or PNG.
+      ]]></description>
+      <description xml:lang="zh-Hans" sparkle:format="markdown"><![CDATA[
+# FramePair 0.3.6.3
+
+- 修复部分 sRGB 照片导出为 JPEG 或 PNG 时无法通过文件验证的问题
+      ]]></description>
+      <enclosure
+        url="https://github.com/CedricChanning/FramePair/releases/download/v0.3.6.3/FramePair-0.3.6.3-macOS-arm64.zip"
+        sparkle:edSignature="CIw371woa8LOa7sgLkj+Cv3qOe6Q+eiBmJcb/cumJn9YI568OBazlUZc/db16OBx4mN/rrmHAw8PpdOl1ABkAw=="
+        length="3837788"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>FramePair 0.3.6.2</title>
       <link>https://github.com/CedricChanning/FramePair/releases/tag/v0.3.6.2</link>
       <sparkle:version>19</sparkle:version>
